@@ -1,0 +1,30 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+header {
+  background: #333;
+  color: white;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin-right: 10px;
+}
+
+main {
+  display: flex;
+  padding: 20px;
+}
+
+article {
+  flex: 3;
+}
+
+aside {
+  flex: 1;
+  background: #f4f4f4;
+  padding: 10px;
+}

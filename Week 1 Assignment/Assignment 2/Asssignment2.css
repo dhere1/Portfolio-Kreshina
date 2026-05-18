@@ -1,0 +1,61 @@
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background: #2c55bd;
+      color: rgb(255, 255, 255);
+    }
+nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      padding: 40px;
+      gap: 40px;
+    }
+    .hero img {
+      width: 400px;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .hero button {
+      padding: 10px 20px;
+      background: #007bff;
+      color: white;
+      border: none;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+    .image-fit-lab {
+      display: flex;
+      gap: 20px;
+      padding: 40px;
+    }
+    .image-fit-lab div {
+      width: 200px;
+      height: 150px;
+      border: 2px solid black;
+    }
+    .fit-cover {
+      background-image: url("https://th.bing.com/th/id/OIP.G37tgeQqSNt7v2oPfj9ltQHaE7?w=270&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3");
+      background-size: cover;
+      background-position: center;
+    }
+    .fit-contain {
+      background-image: url("https://th.bing.com/th/id/OIP.cSgjmqsQ5KmBQQF9qO-8zQHaFq?w=119&h=108&c=7&qlt=90&bgcl=e46ebc&r=0&o=6&dpr=1.1&pid=13.1");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+    }.fit-fill {
+      background-image: url("https://th.bing.com/th/id/OIP.96jr1HSRWR7xgokN2rZrSAHaLH?w=133&h=108&c=7&qlt=90&bgcl=756193&r=0&o=6&dpr=1.1&pid=13.1");
+      background-size: 100% 100%;
+    }
